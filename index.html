@@ -118,6 +118,8 @@ th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-alig
 th{background:var(--accent)}
 .tablewrap{overflow-x:auto}
 .box{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:12px 0}
+.ayuda-caja{background:var(--card);border:2px solid var(--brand);font-size:1rem}
+.ayuda-caja h3{margin:.2rem 0 .4rem;color:var(--brand)}
 .box h3{margin-top:0}
 .code{font-family:ui-monospace,Consolas,monospace;font-size:1.3rem;font-weight:700;letter-spacing:.06em}
 .ok{color:var(--ok)}
@@ -294,10 +296,14 @@ const BIENVENIDA = `<section class="intro">
 <p><strong>No participar no afecta su acceso a ningún programa ni beneficio.</strong></p>
 <p>Lo completa la propia persona o un familiar o referente en su representación; en el caso de niños, niñas y adolescentes, completa su madre, padre, tutor/a o referente. Se completa <strong>una vez por hogar</strong>: si en tu hogar viven varias personas en situación de discapacidad, vas a poder cargar a cada una.</p>
 <p><button type="button" class="btn sec" data-ayuda aria-haspopup="dialog">Ayuda e información del relevamiento</button></p></section>`;
-const AYUDA = `
-<p><strong>¿Necesitás ayuda para completarlo?</strong> Escribinos a dptoinclusion.discapacidad@gmail.com, llamá al 4768410 (interno 502) o al 4768412 (opción 4), o escribí al celular 358 411 5682, de 8:00 a 14:00 h. También estamos en Instagram: DISCAPACIDADR4, o nos encontrás en Bv. Almafuerte al 300.</p>
-<p>¡Gracias por participar!</p>
+const AYUDA_TXT = `Escribinos a <a href="mailto:dptoinclusion.discapacidad@gmail.com">dptoinclusion.discapacidad@gmail.com</a>, llamá al <a href="tel:+543584768410">4768410</a> (interno 502) o al <a href="tel:+543584768412">4768412</a> (opción 4), o escribí al celular 358 411 5682, de 8:00 a 14:00 h. También estamos en Instagram: <a href="https://www.instagram.com/discapacidadr4/" target="_blank" rel="noopener noreferrer">DISCAPACIDADR4<span class="sr"> (se abre en una pestaña nueva)</span></a>, o nos encontrás en <a href="https://maps.app.goo.gl/nfbnWnLoPqPocA9m6" target="_blank" rel="noopener noreferrer">Bv. Almafuerte al 300<span class="sr"> (abre Google Maps en una pestaña nueva)</span></a>.`;
+const AYUDA_FIN = `<p>¡Gracias por participar!</p>
 <p class="hint">Recepción de respuestas: fecha a definir · Código: RSD-2026-v3 · Vigencia: a definir</p>`;
+// Cuadro visible en la bienvenida, antes del consentimiento informado.
+const AYUDA_CAJA = `<section class="intro ayuda-caja" aria-labelledby="ayudaCajaT">
+<h3 id="ayudaCajaT">¿Necesitás ayuda para completarlo?</h3>
+<p>${AYUDA_TXT}</p>
+${AYUDA_FIN}</section>`;
 const ESTANDARES = `
 <h3>Estándares utilizados</h3>
 <p>Este relevamiento utiliza estándares nacionales e internacionales validados:</p>
@@ -308,17 +314,19 @@ const ESTANDARES = `
 <li><strong>Ingresos del hogar:</strong> Canasta Básica Total del INDEC como valor de referencia, según la última medición publicada a la fecha de lanzamiento del relevamiento.</li>
 </ul>
 <p>Se realizaron adaptaciones de lenguaje local (por ejemplo, “anteojos” y “audífonos”). Marco normativo: Ordenanza 1047/18 y su modificatoria 458/26, Ordenanza 162/25 y Ley 25.326.</p>`;
+// Canal para ejercer derechos sobre los datos (consentimiento y constancia): dirección, teléfono y correo como enlaces.
+const CANAL_HTML = `la Dirección de Estadística, Control de Calidad y Procesos (<a href="https://maps.app.goo.gl/AQvDzAUz2S2MnZvv8" target="_blank" rel="noopener noreferrer">Pje. de la Concepción 650<span class="sr"> (abre Google Maps en una pestaña nueva)</span></a>, planta alta · Tel.: <a href="tel:08004445454">0800-444-5454</a>, int. 808 · Correo: <a href="mailto:datos@riocuarto.gov.ar">datos@riocuarto.gov.ar</a>)`;
 const CONSENTIMIENTO = `<section class="intro">
 <h3>Consentimiento informado</h3>
 <p>Declaro que la información que brindo es voluntaria y veraz. No participar no afecta mi acceso a ningún programa ni beneficio. Los datos se tratan de manera confidencial, conforme a la Ley Nacional 25.326 de Protección de los Datos Personales y a la Ordenanza 162/25, y se usan para fines estadísticos y de planificación de políticas públicas municipales y para la gestión, asignación y seguimiento individualizado de programas y prestaciones sociales municipales para personas en situación de discapacidad.</p>
 <p>Este relevamiento <strong>no es anónimo</strong>: mis datos identificatorios se asocian a la información relevada para los fines individuales antes descriptos. Los datos identificatorios no se publican y los informes estadísticos son agregados.</p>
-<p>Si completo el formulario en representación de otra persona, lo hago con su conocimiento y consentimiento, cuando corresponda. Puedo pedir en cualquier momento el acceso, la rectificación o la supresión de mis datos ante ${LISTAS.canalDerechos}.</p></section>`;
+<p>Si completo el formulario en representación de otra persona, lo hago con su conocimiento y consentimiento, cuando corresponda. Puedo pedir en cualquier momento el acceso, la rectificación o la supresión de mis datos ante ${CANAL_HTML}.</p></section>`;
 
 /* ============ PREGUNTAS ============ */
 const notPropia = h => h.quien && h.quien !== 'La propia persona en situación de discapacidad';
 const PAGES = [];
 
-PAGES.push({ id: 'bienvenida', scope: 'h', title: 'Bienvenida y consentimiento informado', intro: BIENVENIDA + CONSENTIMIENTO, introRaw: true, qs: [
+PAGES.push({ id: 'bienvenida', scope: 'h', title: 'Bienvenida y consentimiento informado', intro: BIENVENIDA + AYUDA_CAJA + CONSENTIMIENTO, introRaw: true, qs: [
   { n: '1', var: 'consent', type: 'consent', label: 'He leído y acepto el consentimiento informado y el tratamiento de mis datos, incluido su carácter nominativo, tal como se describe más arriba.' }
 ]});
 
@@ -491,7 +499,7 @@ PERSON_PAGES.push({ id: 'b7', scope: 'p', part: PB, title: 'Bloque 7 · Sistema 
 PERSON_PAGES.push({ id: 'b8', scope: 'p', part: PB, title: 'Bloque 8 · Salud', qs: [
   { n: '35', var: 'salud_cob', type: 'checks', copyPrev: true, label: 'Cobertura de salud', hint: 'Puede marcar varias.', opts: ['Obra social', 'Prepaga', 'PAMI', 'Incluir Salud', { v: 'Solo sistema público (sin cobertura)', excl: true }] },
   { n: '36', var: 'salud_acceso', type: 'radio', label: '¿Accede a los servicios de salud y rehabilitación que necesita?', opts: ['Sí, totalmente', 'Parcialmente', 'No'] },
-  { n: '36.1', var: 'salud_dif', type: 'radio', label: '¿Cuál es la principal dificultad para acceder?', when: (h, p) => p.salud_acceso === 'Parcialmente' || p.salud_acceso === 'No', opts: [
+  { n: '36.1', var: 'salud_dif', type: 'checks', max: 3, label: '¿Cuáles son las principales dificultades para acceder?', hint: 'Puede marcar hasta 3.', when: (h, p) => p.salud_acceso === 'Parcialmente' || p.salud_acceso === 'No', opts: [
     'Demora o falta de turnos', 'Distancia o falta de transporte', 'Costo', 'La cobertura no autoriza o no cubre la prestación',
     'Falta de profesionales o servicios cercanos', 'Barreras de accesibilidad en el lugar de atención', 'Falta de información sobre dónde o cómo acceder', OTRO()] }
 ]});
@@ -504,7 +512,7 @@ PERSON_PAGES.push({ id: 'b9', scope: 'p', part: PB, title: 'Bloque 9 · Educaci�
   { n: '38.1', var: 'edu_tipo', type: 'radio', label: 'Tipo de institución', when: (h, p) => p.edu_asiste === 'Sí', opts: [
     'Nivel inicial (jardín o sala)', 'Escuela de gestión pública o privada', 'Escuela con proyecto de integración', 'Escuela de educación especial',
     'Institución de educación superior (terciario o universidad)', 'Centro de formación laboral o de adultos', OTRO()] },
-  { n: '38.2', var: 'edu_noasiste', type: 'radio', label: '¿Cuál es el principal motivo por el que no asiste?', when: (h, p) => p.edu_asiste === 'No', opts: [
+  { n: '38.2', var: 'edu_noasiste', type: 'checks', max: 3, label: '¿Cuáles son los principales motivos por los que no asiste?', hint: 'Puede marcar hasta 3.', when: (h, p) => p.edu_asiste === 'No', opts: [
     'Ya completó los estudios que quería', 'Falta de vacantes o de escuelas con apoyos', 'Barreras de accesibilidad', 'Razones económicas',
     'Razones de salud o de cuidados', 'No se sintió incluido/a o sufrió discriminación', 'No le interesa', OTRO()] }
 ]});
@@ -940,7 +948,7 @@ function finish() {
       <p>Personas cargadas: ${personas.length} — ${STATE.p.slice(0, nPersons()).map(p => esc(p.nombre || '')).join(', ')}</p></div>
     <h3>Contactos</h3>${contactos.map(x => `<div class="box"><strong>${esc(x.t)}</strong><p>${mk(esc(x.c))}</p></div>`).join('')}
     <div class="resumen"><h3>Resumen de sus respuestas</h3>
-      <p>Revise que las respuestas sean correctas. Si encuentra un error, comuníquese con ${esc(LISTAS.canalDerechos)} e indique el código de constancia <span class="code">${codigo}</span>.</p>
+      <p>Revise que las respuestas sean correctas. Si encuentra un error, comuníquese con ${CANAL_HTML} e indique el código de constancia <span class="code">${codigo}</span>.</p>
       <p class="hint">Este resumen incluye datos personales: guárdelo en un lugar seguro y compártalo solo con quien usted elija.</p>
       ${resumenHTML()}</div>
     <p class="hint noprint">El envío de la constancia por correo y el guardado en el almacenamiento cifrado requieren el servidor del relevamiento (servidores cifrados de la Dirección de Estadística, Control de Calidad y Procesos del Gobierno de Río Cuarto). En esta versión, las respuestas se pueden descargar.</p>
@@ -1012,7 +1020,7 @@ function finish() {
 /* ============ modal de ayuda e información ============ */
 (function () {
   const dlg = document.getElementById('ayuda'); let opener = null;
-  document.getElementById('ayudaB').innerHTML = mk(AYUDA + ESTANDARES);
+  document.getElementById('ayudaB').innerHTML = mk(ESTANDARES);
   document.addEventListener('click', e => { const b = e.target.closest('[data-ayuda]'); if (b) { opener = b; dlg.showModal(); document.getElementById('ayudaX').focus(); } });
   document.getElementById('ayudaX').onclick = () => dlg.close();
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
