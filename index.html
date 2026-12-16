@@ -55,6 +55,7 @@ header.top{background:var(--brand);color:var(--brand-ink);padding:14px 16px}
 header.top .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 header.top h1{font-size:1.05rem;margin:0;font-weight:700}
 header.top p{margin:2px 0 0;font-size:.9rem}
+header.top p.piloto{display:inline-block;margin:0 0 6px;padding:2px 10px;border:2px solid currentColor;border-radius:4px;font-weight:700;letter-spacing:.02em}
 header.top .escudo{display:block;width:min(100%,20rem);aspect-ratio:701/120;margin:0 0 12px;background-color:currentColor;--escudo:url(data:image/png;base64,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);-webkit-mask:var(--escudo) center/contain no-repeat;mask:var(--escudo) center/contain no-repeat}
 @media (forced-colors: active){header.top .escudo{forced-color-adjust:none;background-color:CanvasText}}
 :root[data-font="dislexia"] body{font-family:"OpenDyslexic","Atkinson Hyperlegible Next",system-ui,sans-serif;line-height:1.6;word-spacing:.1em}
@@ -168,17 +169,14 @@ th{background:var(--accent)}
 @media print{.a11y-tab,.a11y-panel{display:none!important}}
 
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.resumen{margin-top:1.5rem}
-.rs-bloque h4{margin:1.5rem 0 .5rem;font-size:1.05rem;color:var(--brand)}
-.rs-persona{display:block;font-size:.9rem;font-weight:400;color:var(--muted)}
-.rs-bloque dl{margin:0}
-.rs-fila{padding:.6rem 0;border-top:1px solid var(--line)}
-.rs-fila dt{color:var(--muted)}
-.rs-fila dd{margin:.2rem 0 0;font-weight:700}
-.rs-fila dd ul{margin:.2rem 0 0;padding-left:1.25rem}
-.rs-fila dd.rs-vacio{font-weight:400;font-style:italic}
-.rs-fila .num{min-width:0;margin-right:.3em}
-@media print{.rs-fila{break-inside:avoid;padding:.4rem 0;border-color:#888}.rs-bloque h4{break-inside:avoid;break-after:avoid;page-break-after:avoid;color:#000}.rs-persona,.rs-fila dt,.rs-fila .num,.resumen .hint{color:#000}}
+.decls{margin-top:1.5rem}
+.decl{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:16px 0}
+.decl h4{margin:0 0 .3rem;font-size:1.1rem;color:var(--brand)}
+.decl h5{margin:1rem 0 .2rem;font-size:1rem}
+.decl p{margin:.35rem 0}
+.decl-meta{color:var(--muted)}
+.decl-meta .code{font-size:1rem}
+.decl .nav{margin-top:12px}
 @media print{
   /* El PDF usa siempre los colores del tema claro, aunque la pantalla esté en modo oscuro o alto contraste. */
   :root{--bg:#fff!important;--card:#fff!important;--ink:#000!important;--muted:#333!important;--line:#999!important;--brand:#1f4e79!important;--accent:#eef2f7!important;--err:#87332d!important;--ok:#185930!important;--field:#555!important}
@@ -188,6 +186,31 @@ th{background:var(--accent)}
   header.top h1{font-size:1.1rem}
 }
 @media print{.nav,.noprint,#app{display:none!important}body{background:#fff;color:#000}.card{border:0}}
+/* Versión impresa compacta: la constancia en una carilla y cada declaración (una por persona) en no más de 3 carillas A4. */
+@media print{
+  @page{size:A4;margin:12mm}
+  :root{--fs:13.3px!important}
+  body{line-height:1.35}
+  header.top{padding:0 0 6px;margin:0 0 8px}
+  header.top .escudo{width:11rem;margin-bottom:4px}
+  header.top h1{font-size:1.05rem}
+  header.top p{font-size:.85rem;margin:0}
+  .card{padding:0;margin:0}
+  #constancia h2{font-size:1.15rem;margin:0 0 .2rem}
+  #constancia p{margin:.2rem 0}
+  #constancia h3{margin:.6rem 0 .25rem;font-size:1rem}
+  #constancia .box{padding:5px 9px;margin:5px 0;break-inside:avoid}
+  #constancia .box h3{margin:0 0 .15rem}
+  .code{font-size:1.05rem}
+  .decl{break-before:page;border:0;padding:0;margin:0}
+  .decl h4{font-size:1.15rem;margin:0 0 .2rem}
+  .decl h5{margin:.55rem 0 .1rem;break-after:avoid}
+  .decl p{margin:.2rem 0;orphans:3;widows:3;text-align:justify;hyphens:auto}
+  .decl-meta,.decl h4{color:#000}
+  /* Al imprimir la declaración de una sola persona, se oculta todo lo demás. */
+  :root[data-imprimir] #constancia > :not(.decls),:root[data-imprimir] .decls > :not(.decl.imprimir){display:none!important}
+  :root[data-imprimir] .decl{break-before:auto}
+}
 </style>
 </head>
 <body>
@@ -209,7 +232,7 @@ th{background:var(--accent)}
   </div>
 </section>
 <header class="top"><div class="wrap">
-  <div><span class="escudo" role="img" aria-label="Gobierno de Río Cuarto, Secretaría de Desarrollo Comunitario"></span><h1>Relevamiento Situacional Autogestionado de Personas en Situación de Discapacidad 2026</h1>
+  <div><span class="escudo" role="img" aria-label="Gobierno de Río Cuarto, Secretaría de Desarrollo Comunitario"></span><p class="piloto">Prueba Piloto - Confidencial</p><h1>Relevamiento Situacional Autogestionado de Personas en Situación de Discapacidad 2026</h1>
   <p>Gobierno de Río Cuarto · Dirección de Estadística, Control de Calidad y Procesos · Formulario v3</p></div>
 </div></header>
 <main id="main" class="wrap">
@@ -894,29 +917,194 @@ function split(obj) {
 }
 function rnd(n) { const a = new Uint8Array(n); crypto.getRandomValues(a); return [...a].map(b => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[b % 32]).join(''); }
 
-/* ---- resumen de respuestas para la constancia (revisión por la persona o su cuidador/a) ---- */
-function respTexto(q, S) {
-  const v = S[q.var];
-  if (q.type === 'consent') return v ? 'Sí, acepto' : 'Sin respuesta';
-  if (v == null || v === '' || (Array.isArray(v) && !v.length)) return 'Sin respuesta';
-  const opts = optsOf(q), otro = S[q.var + '_otro'];
-  const t = x => { const o = opts.find(o => o.v === x); const l = o ? (o.label || o.v) : x; return o && o.other && otro ? `${l}: ${otro}` : l; };
-  if (Array.isArray(v)) return v.map(t);
-  if ((q.type === 'date' || q.type === 'month') && /^\d{4}-\d{2}(-\d{2})?$/.test(v)) return v.split('-').reverse().join('/');
-  return t(String(v));
-}
-function resumenHTML() {
-  return pageList().filter(pageOn).map(pg => {
-    const S = scopeObj(pg);
-    const filas = pg.qs.filter(q => q.var && q.type !== 'info' && qOn(q, pg)).map(q => {
-      const r = respTexto(q, S), vacio = r === 'Sin respuesta';
-      const dd = Array.isArray(r) ? (r.length > 1 ? `<ul>${r.map(y => `<li>${esc(y)}</li>`).join('')}</ul>` : esc(r[0])) : esc(r);
-      return `<div class="rs-fila"><dt><span class="num">${esc(q.n)}.</span> ${esc(q.label)}</dt><dd${vacio ? ' class="rs-vacio"' : ''}>${dd}</dd></div>`;
-    });
-    if (!filas.length) return '';
-    const quien = pg.scope === 'p' ? `<span class="rs-persona">Persona ${pg.idx + 1}${S.nombre ? ' · ' + esc(S.nombre) : ''}</span>` : '';
-    return `<section class="rs-bloque"><h4>${quien}${esc(pg.title)}</h4><dl>${filas.join('')}</dl></section>`;
-  }).join('');
+/* ---- declaración de datos consignados: un documento redactado por cada persona en situación de discapacidad ---- */
+const QPOR = {};
+[...PAGES, ...PERSON_PAGES, PAGE_C].forEach(pg => pg.qs.forEach(q => { if (q.var) QPOR[q.var] = [q, pg]; }));
+// Nombres propios y siglas que no se pasan a minúscula dentro de una oración.
+const PROPIO = /^(DNI|CUD|PAMI|Incluir Salud|Concejo|Defensoría|Centro de Gestión|Junta|Dirección de Estadística|Departamento de Inclusión|Taller Protegido|Talleres inclusivos|Centro 11|Pensión)/;
+const minus = s => (PROPIO.test(s) || !/^[A-ZÁÉÍÓÚÑ][a-záéíóúñü]/.test(s)) ? s : s[0].toLowerCase() + s.slice(1);
+const lista = a => a.length < 2 ? (a[0] || '') : a.slice(0, -1).join(', ') + ' y ' + a[a.length - 1];
+const sinPunto = s => String(s).trim().replace(/[.\s]+$/, '');
+const fechaAR = d => d ? String(d).split('-').reverse().join('/') : '';
+
+function declaracionHTML(idx, codigo, now) {
+  const P = STATE.p[idx] || {}, H = STATE.h, n = nPersons();
+  // Valor guardado, solo si la pregunta se le mostró a esta persona.
+  const crudo = v => { const e = QPOR[v]; if (!e) return; const pg = { ...e[1], idx }; if (!pageOn(pg) || !qOn(e[0], pg)) return; const x = scopeObj(pg)[v]; return empty(x) ? undefined : x; };
+  // Texto legible: etiqueta de la opción (en minúscula dentro de la oración) o lo escrito en «Otro».
+  const txt = (v, tal) => {
+    const x = crudo(v); if (x === undefined) return; const [q, pg] = QPOR[v]; const S = scopeObj({ ...pg, idx }); const opts = optsOf(q);
+    const uno = y => { const o = opts.find(o => o.v === y); if (o && o.other) { const t = sinPunto(S[v + '_otro'] || 'otro'); return esc(tal ? t : minus(t)); } const t = o ? (o.label || o.v) : String(y); return esc(tal ? t : minus(t)); };
+    return Array.isArray(x) ? x.map(uno) : uno(x);
+  };
+  const L = (v, tal) => { const t = txt(v, tal); return t === undefined ? undefined : (Array.isArray(t) ? lista(t) : t); };
+  const c = v => crudo(v);
+  const N = esc(P.nombre || `la persona ${idx + 1}`);
+  const secc = [];
+  const add = (titulo, frases) => { const f = frases.filter(Boolean); if (f.length) secc.push(`<h5>${titulo}</h5><p>${f.join(' ')}</p>`); };
+  const unoVarios = (arr, uno, varios) => arr.length === 1 ? uno : varios;
+
+  // Quién declara
+  const propia = H.quien === 'La propia persona en situación de discapacidad';
+  const cuando = `el ${now.toLocaleDateString('es-AR')} a las ${now.toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })} h`;
+  const rel = 'en el Relevamiento Situacional Autogestionado de Personas en Situación de Discapacidad 2026 del Gobierno de Río Cuarto';
+  let intro;
+  const P0 = STATE.p[0] || {};
+  if (propia && idx === 0) intro = `Yo, ${N}, declaro que los datos que se detallan a continuación son los que consigné ${rel} ${cuando}, con el código de constancia ${codigo}.`;
+  // Si completó la propia persona y cargó a otras del hogar, quien declara es ella (persona 1).
+  else if (propia) intro = `Yo, ${esc(P0.nombre || 'la persona 1')}${P0.doc_numero ? `, documento ${esc(P0.doc_numero)}` : ''}, declaro que los datos de ${N} que se detallan a continuación son los que consigné ${rel} ${cuando}, con el código de constancia ${codigo}, como integrante de su hogar.`;
+  else {
+    const vinc = L('quien_vinculo');
+    intro = `Yo, ${esc(H.quien_nombre || '')}${H.quien_dni ? `, DNI ${esc(H.quien_dni)}` : ''}, ${vinc ? `en mi carácter de ${vinc} de ${N} y en su representación` : `en representación de ${N}`}, declaro que los datos que se detallan a continuación son los que consigné ${rel} ${cuando}, con el código de constancia ${codigo}.` +
+      (c('quien_decl') ? ' Declaro, además, que completé el formulario con su conocimiento y consentimiento, cuando corresponde.' : '');
+  }
+  const previas = [
+    c('consent') ? 'Acepté el consentimiento informado y el tratamiento de los datos, incluido su carácter nominativo.' : '',
+    L('canal') ? `Tomé conocimiento del relevamiento por medio de: ${L('canal')}.` : ''
+  ];
+
+  // Hogar
+  const alt = c('domicilio_altura');
+  const calle = L('domicilio_calle', true);
+  const hp = +c('hogar_personas'), pcd = +c('hogar_pcd');
+  const tenencia = { 'Propia': 'es propia', 'Alquilada': 'es alquilada', 'Prestada': 'es prestada', 'Ocupada': 'está ocupada', 'Prefiero no responder': 'no se informó su tenencia' }[c('tenencia')] || (c('tenencia') ? `su tenencia es: ${L('tenencia')}` : '');
+  const viv = L('vivienda'); const art = viv ? (/^(casa|pieza|vivienda)/.test(viv) ? 'una' : 'un') : '';
+  const acc = { 'Sí, totalmente': 'es totalmente accesible', 'Parcialmente': 'es parcialmente accesible', 'No': 'no es accesible' }[c('viv_acc')];
+  const tel = c('telefono'), correo = c('correo');
+  add('Datos del hogar', [
+    calle ? `El domicilio del hogar es ${calle} ${alt === 'Sin número' ? 'sin número' : esc(alt || '')}${L('barrio', true) ? `, ${/^barrio\s/i.test(L('barrio', true)) ? '' : 'barrio '}${L('barrio', true)}` : ''}, en la ciudad de Río Cuarto.` : '',
+    { 'Sí, de forma permanente': `${N} reside en la ciudad de Río Cuarto de forma permanente.`, 'No': `${N} no reside en la ciudad de Río Cuarto.` }[c('reside')] ||
+      (c('reside') ? `${N} reside en la ciudad de Río Cuarto de forma temporaria.` : ''),
+    tel || correo ? `Los datos de contacto del hogar son ${[tel ? `el teléfono ${esc(tel)}` : '', correo ? `el correo electrónico ${esc(correo)}` : ''].filter(Boolean).join(' y ')}.` : '',
+    hp ? `En el hogar ${hp === 1 ? 'vive 1 persona' : `viven ${hp} personas`}${pcd ? `, de las cuales ${pcd} ${pcd === 1 ? 'está' : 'están'} en situación de discapacidad` : ''}.` : '',
+    viv ? `La vivienda es ${art} ${viv}${tenencia ? ` y ${tenencia}` : ''}.` : (tenencia ? `La vivienda ${tenencia}.` : ''),
+    acc ? `Para ${pcd > 1 ? 'las personas' : 'la persona'} en situación de discapacidad, la vivienda ${acc}${L('viv_acc_barreras') ? `; presenta estas barreras: ${L('viv_acc_barreras')}` : ''}.` : '',
+    has(c('servicios'), 'Ninguno de los anteriores') ? 'La vivienda no cuenta con agua potable de red, cloacas, gas natural ni electricidad.' : (L('servicios') ? `La vivienda cuenta con ${L('servicios')}.` : ''),
+    { 'Sí, conexión fija (wifi)': 'El hogar tiene acceso a internet mediante conexión fija (wifi).', 'Sí, solo con datos del celular': 'El hogar tiene acceso a internet solo con datos del celular.', 'No tiene acceso': 'El hogar no tiene acceso a internet.' }[c('internet')],
+    c('ingreso_canastas') === 'Sin ingresos' ? 'El hogar no tiene ingresos.' : c('ingreso_canastas') === 'Prefiero no responder' ? 'Se prefirió no informar los ingresos del hogar.' :
+      (c('ingreso_canastas') ? `Los ingresos mensuales del hogar son de ${L('ingreso_canastas')}.` : ''),
+    { 'Totalmente': 'Las necesidades básicas del hogar (alimentación, salud y servicios) están totalmente cubiertas.', 'Parcialmente': 'Las necesidades básicas del hogar (alimentación, salud y servicios) están parcialmente cubiertas.', 'No': 'Las necesidades básicas del hogar (alimentación, salud y servicios) no están cubiertas.' }[c('nec_basicas')]
+  ]);
+
+  // Identidad
+  const edad = ageOf(P.nacimiento);
+  const doc = c('doc_grupo') === 'DNI disponible'
+    ? `${N} tiene DNI${c('doc_numero') ? ` número ${esc(c('doc_numero'))}` : ''}${L('doc_detalle') ? ` (${L('doc_detalle')})` : ''}.`
+    : (c('doc_grupo') ? `Sobre su situación documental, se consignó: ${L('doc_grupo')}${L('doc_detalle') ? `, ${L('doc_detalle')}` : ''}${c('doc_numero') ? `, número ${esc(c('doc_numero'))}` : ''}.` : '');
+  const gen = c('genero');
+  add(`Datos de ${N}`, [
+    doc,
+    { 'Sí': 'Necesita acompañamiento para regularizar su documentación.', 'No': 'No necesita acompañamiento para regularizar su documentación.' }[c('doc_acomp')] || (c('doc_acomp') ? 'No sabe si necesita acompañamiento para regularizar su documentación y requiere orientación.' : ''),
+    P.nacimiento ? `Nació el ${fechaAR(P.nacimiento)}${edad !== null ? ` (${edad} ${edad === 1 ? 'año' : 'años'})` : ''}.` : '',
+    gen === 'Prefiero no responder' ? 'Se prefirió no informar su género.' : gen === 'Otra identidad / ninguna de las anteriores' ? 'Su identidad de género no corresponde a las categorías propuestas.' : (gen ? `Se identifica como ${L('genero')}.` : ''),
+    has(c('convivencia'), 'Vive sola/o') ? 'Vive sola/o.' : (L('convivencia') ? `Convive con: ${L('convivencia')}.` : '')
+  ]);
+
+  // Dificultades (Grupo de Washington) y situación de discapacidad
+  const WG = [['wg_ver', 'ver, incluso cuando usa anteojos o lentes'], ['wg_oir', 'oír, incluso cuando usa audífono'], ['wg_caminar', 'caminar o subir escalones'],
+    ['wg_recordar', 'recordar o concentrarse'], ['wg_cuidado', 'valerse por sí mismo/a, como lavarse el cuerpo o vestirse'], ['wg_comunicar', 'comunicarse en su lenguaje habitual']];
+  const grupo = (pares, niveles) => niveles.map(([nivel, f]) => { const a = pares.filter(([v]) => c(v) === nivel).map(([, t]) => t); return a.length ? f(a) : ''; });
+  const wg = grupo(WG, [
+    ['No tiene ninguna dificultad', a => `No tiene ninguna dificultad para ${a.length > 1 ? a.slice(0, -1).join('; para ') + '; ni para ' + a[a.length - 1] : a[0]}.`],
+    ['Tiene cierta dificultad', a => `Tiene cierta dificultad para ${a.join('; para ')}.`],
+    ['Tiene mucha dificultad', a => `Tiene mucha dificultad para ${a.join('; para ')}.`],
+    ['Le resulta imposible', a => `Le resulta imposible ${a.join('; ')}.`],
+    ['Prefiero no responder', a => `Se prefirió no responder sobre la dificultad para ${a.join('; para ')}.`]
+  ]);
+  const cud = c('cud');
+  const motivo = c('cud_motivo') === 'No sabe / Prefiero no responder' ? '; no se informó el motivo' : (L('cud_motivo') ? `, porque ${L('cud_motivo')}` : '');
+  const venc = c('cud_venc') === 'No lo sé' ? ', y no conoce su fecha de vencimiento' : (c('cud_venc') ? `, con vencimiento en ${fechaAR(c('cud_venc'))}` : '');
+  add('Situación de discapacidad', [
+    ...wg,
+    has(c('tipo_disc'), 'No sabe / No responde') ? 'No sabe o no responde sobre el tipo de su situación de discapacidad.' : (L('tipo_disc') ? `Según su autopercepción, su situación de discapacidad es de tipo ${L('tipo_disc')}.` : ''),
+    cud === 'Sí' ? `Posee Certificado Único de Discapacidad (CUD)${venc}.` : cud === 'En trámite' ? `Su Certificado Único de Discapacidad (CUD) está en trámite${venc}.` : cud === 'No' ? `No posee Certificado Único de Discapacidad (CUD)${motivo}.` : '',
+    { 'Sí': 'Tiene un diagnóstico o informe profesional que acredita su situación de discapacidad.', 'No': 'No tiene un diagnóstico o informe profesional que acredite su situación de discapacidad.', 'No sabe': 'No sabe si tiene un diagnóstico o informe profesional que acredite su situación de discapacidad.' }[c('diagnostico')]
+  ]);
+
+  // Apoyos y cuidados
+  const apoyos = c('apoyo_tipos') || [];
+  const cv = c('cuid_vinculo');
+  const horas = c('cuid_horas');
+  add('Apoyos y cuidados', [
+    has(apoyos, 'Ninguno') ? 'No recibe apoyos.' : has(apoyos, 'No sabe / no puede precisar') ? 'No sabe o no puede precisar qué apoyos recibe.' : (L('apoyo_tipos') ? `Recibe ${unoVarios(apoyos, 'este apoyo', 'estos apoyos')}: ${L('apoyo_tipos')}.` : ''),
+    c('apoyo_necesita') === 'Sí' ? `Necesita apoyos que actualmente no recibe${L('apoyo_necesita_tipos') ? `: ${L('apoyo_necesita_tipos')}` : ''}.` : c('apoyo_necesita') === 'No' ? 'No necesita apoyos además de los que recibe.' : (c('apoyo_necesita') ? 'No sabe o no puede precisar si necesita apoyos que hoy no recibe.' : ''),
+    cv === 'El cuidado se comparte entre varias personas' ? 'Su cuidado se comparte entre varias personas.' : (QPOR.cuid_vinculo && cv ? (optsOf(QPOR.cuid_vinculo[0]).find(o => o.v === cv && o.other) ? `Su persona cuidadora principal es: ${L('cuid_vinculo')}.` : `Su persona cuidadora principal es su ${L('cuid_vinculo')}.`) : ''),
+    horas === 'Todo el día' ? 'El cuidado le demanda a la persona cuidadora todo el día.' : (horas ? `El cuidado le demanda a la persona cuidadora ${L('cuid_horas')} por día.` : ''),
+    { 'Sí, lo dejó': 'La persona cuidadora tuvo que dejar su trabajo para cuidar.', 'Sí, redujo sus horas': 'La persona cuidadora tuvo que reducir sus horas de trabajo para cuidar.', 'No': 'La persona cuidadora no tuvo que reducir ni dejar su trabajo para cuidar.' }[c('cuid_trabajo')],
+    { 'Sí, regularmente': 'La persona cuidadora cuenta regularmente con ayuda o tiempo de descanso.', 'A veces': 'La persona cuidadora cuenta a veces con ayuda o tiempo de descanso.', 'No': 'La persona cuidadora no cuenta con ayuda ni tiempo de descanso.' }[c('cuid_descanso')]
+  ]);
+
+  // Salud
+  const dif = c('salud_dif') || [];
+  add('Salud', [
+    has(c('salud_cob'), 'Solo sistema público (sin cobertura)') ? 'No tiene cobertura de salud y se atiende solo en el sistema público.' : (L('salud_cob') ? `Su cobertura de salud es: ${L('salud_cob')}.` : ''),
+    { 'Sí, totalmente': 'Accede totalmente a los servicios de salud y rehabilitación que necesita.', 'Parcialmente': 'Accede parcialmente a los servicios de salud y rehabilitación que necesita.', 'No': 'No accede a los servicios de salud y rehabilitación que necesita.' }[c('salud_acceso')],
+    L('salud_dif') ? `${unoVarios(dif, 'La principal dificultad para acceder es', 'Las principales dificultades para acceder son')}: ${L('salud_dif')}.` : ''
+  ]);
+
+  // Educación
+  const tipoEdu = { 'Nivel inicial (jardín o sala)': 'el nivel inicial (jardín o sala)', 'Escuela de gestión pública o privada': 'una escuela de gestión pública o privada', 'Escuela con proyecto de integración': 'una escuela con proyecto de integración',
+    'Escuela de educación especial': 'una escuela de educación especial', 'Institución de educación superior (terciario o universidad)': 'una institución de educación superior (terciario o universidad)', 'Centro de formación laboral o de adultos': 'un centro de formación laboral o de adultos' }[c('edu_tipo')]
+    || (c('edu_tipo') ? `esta institución educativa: ${L('edu_tipo')}` : 'una institución educativa');
+  const mot = c('edu_noasiste') || [];
+  add('Educación', [
+    c('edu_nivel') === 'Sin instrucción' ? 'No tiene instrucción formal.' : (L('edu_nivel') ? `Su nivel educativo alcanzado es ${L('edu_nivel')}.` : ''),
+    c('edu_asiste') === 'Sí' ? `Asiste actualmente a ${tipoEdu}.` : c('edu_asiste') === 'No' ? `No asiste actualmente a una institución educativa${L('edu_noasiste') ? `. ${unoVarios(mot, 'El principal motivo es', 'Los principales motivos son')}: ${L('edu_noasiste')}` : ''}.` : ''
+  ]);
+
+  // Trabajo y protección social
+  const modal = { 'Relación de dependencia con aportes (público o privado)': 'en relación de dependencia con aportes (público o privado)', 'Relación de dependencia sin aportes': 'en relación de dependencia sin aportes',
+    'Cuenta propia (monotributo, emprendimiento u oficio)': 'por cuenta propia (monotributo, emprendimiento u oficio)', 'Taller protegido, empleo con apoyo o cooperativa': 'en un taller protegido, empleo con apoyo o cooperativa',
+    'Programa de empleo o capacitación laboral': 'en un programa de empleo o capacitación laboral' }[c('lab_modalidad')] || (c('lab_modalidad') ? `en esta modalidad: ${L('lab_modalidad')}` : '');
+  const sit = c('lab_sit');
+  add('Trabajo y protección social', [
+    sit === 'Trabaja (ocupado/a)' ? `Trabaja${modal ? ' ' + modal : ''}${c('lab_tarea') ? `; su tarea u oficio es ${esc(minus(sinPunto(c('lab_tarea'))))}` : ''}.` :
+      sit === 'No trabaja y busca trabajo (desocupado/a)' ? 'No trabaja y busca trabajo.' : sit === 'No trabaja ni busca trabajo (inactivo/a; incluye estudiantes y tareas de cuidado)' ? 'No trabaja ni busca trabajo.' :
+      sit ? 'Es jubilado/a o pensionado/a por régimen contributivo.' : '',
+    { 'Sí': 'Recibe Pensión No Contributiva por Invalidez.', 'No': 'No recibe Pensión No Contributiva por Invalidez.', 'En trámite': 'Su Pensión No Contributiva por Invalidez está en trámite.' }[c('pnc')],
+    has(c('pre_otras'), 'Ninguno') ? 'No recibe otras prestaciones ni programas de protección social.' : (L('pre_otras') ? `Recibe ${unoVarios(c('pre_otras'), 'esta prestación o programa', 'estas prestaciones o programas')} de protección social: ${L('pre_otras')}.` : '')
+  ]);
+
+  // Accesibilidad, barreras y movilidad
+  const BAR = [['bar_fisica', 'para moverse por la calle, entrar a edificios o usar el transporte'], ['bar_comunic', 'para entender carteles, folletos y la información que le dan'],
+    ['bar_sensorial', 'por el ruido, la luz o la falta de señales sonoras, visuales o táctiles en los lugares'], ['bar_digital', 'para usar páginas web y aplicaciones o hacer trámites en línea'],
+    ['bar_cognitiva', 'para entender trámites, formularios y señalética']];
+  const yl = a => a.length > 1 ? a.slice(0, -1).join('; ') + '; y ' + a[a.length - 1] : a[0];
+  const tdif = c('trans_dif') || [];
+  const uso = c('trans_uso');
+  add('Accesibilidad, barreras y movilidad', [
+    ...grupo(BAR, [
+      ['Sin barreras', a => `No encuentra barreras ${a.length > 1 ? a.slice(0, -1).join('; ') + '; ni ' + a[a.length - 1] : a[0]}.`], ['Algunas barreras', a => `Encuentra algunas barreras ${yl(a)}.`],
+      ['Muchas barreras', a => `Encuentra muchas barreras ${yl(a)}.`], ['No sé / No aplica', a => `No sabe o no corresponde evaluar las barreras ${yl(a)}.`]]),
+    L('bar_lugares') ? `Los lugares o situaciones donde encuentra más barreras son: ${L('bar_lugares')}.` : '',
+    has(c('dispositivos'), 'Ninguno') ? 'No usa habitualmente teléfono celular, computadora ni tablet.' : (L('dispositivos') ? `Usa habitualmente: ${L('dispositivos')}.` : ''),
+    has(c('trans_medios'), 'No sale habitualmente de su casa') ? 'No sale habitualmente de su casa.' : (L('trans_medios') ? `Para moverse por la ciudad usa habitualmente: ${L('trans_medios')}.` : ''),
+    ({ 'Sin dificultad': 'Puede usar el transporte público urbano sin dificultad', 'Con dificultad': 'Puede usar el transporte público urbano, pero con dificultad', 'No puede': 'No puede usar el transporte público urbano', 'No lo necesita o no lo usa': 'No necesita o no usa el transporte público urbano' }[uso] || '') +
+      (uso ? (L('trans_dif') ? `. ${unoVarios(tdif, 'La principal dificultad es', 'Las principales dificultades son')}: ${L('trans_dif')}.` : '.') : '')
+  ]);
+
+  // Participación y programas municipales
+  add('Participación y programas municipales', [
+    has(c('part_act'), 'Ninguna') ? `En el último año no participó en actividades fuera del hogar${L('part_barreras') ? `. Lo que le impidió participar fue: ${L('part_barreras')}` : ''}.` :
+      (L('part_act') ? `En el último año participó en estas actividades fuera del hogar: ${L('part_act')}.` : ''),
+    c('prog_participa') === 'Sí' ? `Participa en ${L('prog_cuales') ? `estos programas o servicios municipales: ${L('prog_cuales')}` : 'programas o servicios municipales para personas en situación de discapacidad'}.` :
+      c('prog_participa') === 'No' ? 'No participa en programas ni servicios municipales para personas en situación de discapacidad.' : '',
+    has(c('prog_interes'), 'Ninguno por ahora') ? 'Por ahora no le interesa participar en otros programas municipales.' : (L('prog_interes') ? `Le interesaría participar en: ${L('prog_interes')}.` : ''),
+    c('discrim') === 'Sí' ? `En el último año se sintió discriminado/a por su situación de discapacidad${c('discrim_donde') ? `, en este ámbito: ${esc(minus(sinPunto(c('discrim_donde'))))}` : ''}.` :
+      c('discrim') === 'No' ? 'En el último año no se sintió discriminado/a por su situación de discapacidad.' : ''
+  ]);
+
+  add('Comentario final', [c('comentario') ? `Como comentario final, se expresó: «${esc(sinPunto(c('comentario')))}».` : '']);
+
+  const cierre = `Declaro que los datos consignados son veraces. Se tratan de manera confidencial, conforme a la Ley Nacional 25.326 de Protección de los Datos Personales y a la Ordenanza 162/25. Si encuentro un error, puedo pedir su rectificación ante ${CANAL_HTML}, indicando el código de constancia ${codigo}.`;
+  return `<article class="decl" id="decl-${idx}" aria-labelledby="decl-${idx}-t">
+    <h4 id="decl-${idx}-t">Declaración de datos consignados${n > 1 ? ` · Persona ${idx + 1} de ${n}` : ''}: ${N}</h4>
+    <p class="decl-meta">Código de constancia: <span class="code">${codigo}</span> · Fecha y hora: ${now.toLocaleString('es-AR', { hourCycle: 'h23' })}</p>
+    <p>${intro} ${previas.filter(Boolean).join(' ')}</p>
+    ${secc.join('\n    ')}
+    <p class="decl-cierre">${cierre}</p>
+    <div class="nav noprint"><button type="button" class="btn sec" data-decl="${idx}">Imprimir o guardar en PDF la declaración de ${N}</button></div>
+  </article>`;
 }
 
 function finish() {
@@ -943,21 +1131,27 @@ function finish() {
     <p>Gracias por participar del Relevamiento Situacional Autogestionado de Personas en Situación de Discapacidad 2026.</p>
     <div class="box"><h3>Constancia</h3>
       <p>Código: <span class="code">${codigo}</span></p>
-      <p>Fecha y hora: ${now.toLocaleString('es-AR')}</p>
+      <p>Fecha y hora: ${now.toLocaleString('es-AR', { hourCycle: 'h23' })}</p>
       <p>Completado por: ${esc(quien || '')}</p>
       <p>Personas cargadas: ${personas.length} — ${STATE.p.slice(0, nPersons()).map(p => esc(p.nombre || '')).join(', ')}</p></div>
     <h3>Contactos</h3>${contactos.map(x => `<div class="box"><strong>${esc(x.t)}</strong><p>${mk(esc(x.c))}</p></div>`).join('')}
-    <div class="resumen"><h3>Resumen de sus respuestas</h3>
-      <p>Revise que las respuestas sean correctas. Si encuentra un error, comuníquese con ${CANAL_HTML} e indique el código de constancia <span class="code">${codigo}</span>.</p>
-      <p class="hint">Este resumen incluye datos personales: guárdelo en un lugar seguro y compártalo solo con quien usted elija.</p>
-      ${resumenHTML()}</div>
+    <section class="decls" aria-labelledby="decls-t"><h3 id="decls-t">${personas.length > 1 ? 'Declaraciones' : 'Declaración'} de datos consignados</h3>
+      <p class="noprint">${personas.length > 1 ? `Se generó una declaración por cada persona en situación de discapacidad del hogar (${personas.length}). Cada una se puede imprimir o guardar en PDF por separado.` : 'Se generó una declaración con todos los datos consignados. Se puede imprimir o guardar en PDF.'} Léala con atención para comprobar que los datos sean correctos. Si encuentra un error, comuníquese con ${CANAL_HTML} e indique el código de constancia <span class="code">${codigo}</span>.</p>
+      <p class="hint">${personas.length > 1 ? 'Las declaraciones incluyen datos personales: guárdelas en un lugar seguro y compártalas' : 'La declaración incluye datos personales: guárdela en un lugar seguro y compártala'} solo con quien usted elija.</p>
+      ${personas.map((_, i) => declaracionHTML(i, codigo, now)).join('')}</section>
     <p class="hint noprint">El envío de la constancia por correo y el guardado en el almacenamiento cifrado requieren el servidor del relevamiento (servidores cifrados de la Dirección de Estadística, Control de Calidad y Procesos del Gobierno de Río Cuarto). En esta versión, las respuestas se pueden descargar.</p>
-    <div class="nav noprint"><button type="button" class="btn sec" id="print">Imprimir o guardar en PDF (constancia y resumen)</button><button type="button" class="btn primary" id="dl">Descargar respuestas (JSON)</button></div></div>`;
-  document.getElementById('print').onclick = () => {
-    // El título del documento se usa como nombre sugerido del PDF.
-    const t = document.title; document.title = 'Constancia ' + codigo;
-    addEventListener('afterprint', () => { document.title = t; }, { once: true }); window.print();
+    <div class="nav noprint"><button type="button" class="btn sec" id="print">Imprimir o guardar en PDF todo (constancia y ${personas.length > 1 ? 'declaraciones' : 'declaración'})</button><button type="button" class="btn primary" id="dl">Descargar respuestas (JSON)</button></div></div>`;
+  // Imprimir todo, o solo la declaración de una persona (un documento por persona). El título se usa como nombre sugerido del PDF.
+  const r = document.documentElement;
+  const limpiar = () => { delete r.dataset.imprimir; fin.querySelectorAll('.decl.imprimir').forEach(e => e.classList.remove('imprimir')); };
+  const imprimir = (titulo, i) => {
+    limpiar(); const t = document.title; document.title = titulo;
+    if (i != null) { r.dataset.imprimir = ''; document.getElementById('decl-' + i).classList.add('imprimir'); }
+    addEventListener('afterprint', () => { document.title = t; limpiar(); }, { once: true });
+    window.print();
   };
+  document.getElementById('print').onclick = () => imprimir('Constancia ' + codigo);
+  fin.querySelectorAll('[data-decl]').forEach(b => b.onclick = () => { const i = +b.dataset.decl; imprimir(`Declaración ${codigo} - Persona ${i + 1}${STATE.p[i].nombre ? ' - ' + STATE.p[i].nombre : ''}`, i); });
   document.getElementById('dl').onclick = () => {
     const blob = new Blob([JSON.stringify(record, null, 2)], { type: 'application/json' });
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = codigo + '.json'; document.body.appendChild(a); a.click(); a.remove();
