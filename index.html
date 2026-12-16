@@ -233,7 +233,7 @@ th{background:var(--accent)}
 </section>
 <header class="top"><div class="wrap">
   <div><span class="escudo" role="img" aria-label="Gobierno de Río Cuarto, Secretaría de Desarrollo Comunitario"></span><p class="piloto">Prueba Piloto - Confidencial</p><h1>Relevamiento Situacional Autogestionado de Personas en Situación de Discapacidad 2026</h1>
-  <p>Gobierno de Río Cuarto · Dirección de Estadística, Control de Calidad y Procesos · Formulario v3</p></div>
+  <p>Gobierno de Río Cuarto · Dirección de Estadística, Control de Calidad y Procesos · Código RSD-2026-V1</p></div>
 </div></header>
 <main id="main" class="wrap">
   <div id="app"></div>
@@ -267,7 +267,7 @@ const PROGRAMAS = [
   { v: 'Taller Protegido Municipal “Dra. Carolina Tobar García”', d: 'formación laboral, producción y comercialización', contacto: 'Dirección: Bv. Almafuerte 300 · Tel.: 358 483 7074 · Correo: tobargariere@gmail.com · Web: www.portaldelandino.tiendanegocio.com' },
   { v: 'Centro 11. Programa de deportes adaptados', contacto: null }
 ];
-const CONSENT_VERSION = 'v3';
+const CONSENT_VERSION = 'v1';
 const CANAL_URL = new URLSearchParams(location.search).get('canal');
 
 /* ============ utilidades ============ */
@@ -321,7 +321,7 @@ const BIENVENIDA = `<section class="intro">
 <p><button type="button" class="btn sec" data-ayuda aria-haspopup="dialog">Ayuda e información del relevamiento</button></p></section>`;
 const AYUDA_TXT = `Escribinos a <a href="mailto:dptoinclusion.discapacidad@gmail.com">dptoinclusion.discapacidad@gmail.com</a>, llamá al <a href="tel:+543584768410">4768410</a> (interno 502) o al <a href="tel:+543584768412">4768412</a> (opción 4), o escribí al celular 358 411 5682, de 8:00 a 14:00 h. También estamos en Instagram: <a href="https://www.instagram.com/discapacidadr4/" target="_blank" rel="noopener noreferrer">DISCAPACIDADR4<span class="sr"> (se abre en una pestaña nueva)</span></a>, o nos encontrás en <a href="https://maps.app.goo.gl/nfbnWnLoPqPocA9m6" target="_blank" rel="noopener noreferrer">Bv. Almafuerte al 300<span class="sr"> (abre Google Maps en una pestaña nueva)</span></a>.`;
 const AYUDA_FIN = `<p>¡Gracias por participar!</p>
-<p class="hint">Recepción de respuestas: fecha a definir · Código: RSD-2026-v3 · Vigencia: a definir</p>`;
+<p class="hint">Recepción de respuestas: fecha a definir · Código: RSD-2026-V1 · Vigencia: a definir</p>`;
 // Cuadro visible en la bienvenida, antes del consentimiento informado.
 const AYUDA_CAJA = `<section class="intro ayuda-caja" aria-labelledby="ayudaCajaT">
 <h3 id="ayudaCajaT">¿Necesitás ayuda para completarlo?</h3>
@@ -1114,7 +1114,7 @@ function finish() {
   hReg.domicilio = [STATE.h.domicilio_calle, STATE.h.domicilio_altura === 'Sin número' ? 'S/N' : STATE.h.domicilio_altura].filter(Boolean).join(' ');
   const personas = STATE.p.slice(0, nPersons()).map((p, i) => { const [r, e] = split(p); return { reg: { persona: i + 1, ...r }, est: { persona: i + 1, ...e, ...calc(p) } }; });
   const record = {
-    meta: { codigo, fecha_hora: now.toISOString(), version_formulario: 'v3', version_consentimiento: CONSENT_VERSION, canal_desde_enlace: !!CANAL_URL },
+    meta: { codigo, fecha_hora: now.toISOString(), version_formulario: 'v1', version_consentimiento: CONSENT_VERSION, canal_desde_enlace: !!CANAL_URL },
     registro: { id_interno: idInterno, ...hReg, personas: personas.map(x => x.reg) },
     estadistica: { id_interno: idInterno, hogar: hEst, personas: personas.map(x => x.est) }
   };
